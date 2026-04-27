@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* ── Fonts ── */
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap");
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #0d0d0d;
+  color: #f0ede6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Syne", sans-serif;
+}
+
+/* ── Scroll reveal ── */
+/* Base hidden state — applied by useScrollReveal hook */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children */
+.reveal-child {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+.reveal-child.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Parallax layers ── */
+/* The bg div inside each section is positioned absolute and scaled up
+   so the parallax translate never shows edges. The JS hook drives transform. */
+.parallax-bg {
+  will-change: transform;
+  /* Scale is set inline — 1.15 gives ~15% overflow on each side */
+}
+
+/* ── Smooth anchor scrolling ── */
+html {
+  scroll-behavior: smooth;
+}
