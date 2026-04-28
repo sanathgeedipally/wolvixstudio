@@ -26,7 +26,7 @@ export default function Footer() {
             items={["Landing pages", "Business sites", "Web apps"]}
           />
           <FooterCol title="Studio" items={["Work", "About", "Contact"]} />
-          <FooterCol title="Contact" items={["hello@wolvixstudio.com"]} />
+          <FooterCol title="Contact" items={["wolvixstudio@gmail.com"]} />
         </div>
 
         {/* Bottom */}

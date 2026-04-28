@@ -26,7 +26,7 @@ export default function Contact() {
 
           {/* WhatsApp CTA */}
           <a
-            href="https://wa.me/919948431075"
+            href="https://wa.me/919948431075?text=Hi%20I%20want%20a%20free%20website%20audit"
             target="_blank"
             className="inline-block bg-[#25D366] text-black font-semibold px-6 py-3 rounded-md hover:scale-[1.05] transition-all mb-4"
           >
@@ -50,18 +50,62 @@ export default function Contact() {
             Get your free website audit
           </h3>
 
-          <form className="flex flex-col gap-4">
+          <form
+            action="https://formspree.io/f/xkoklqon"
+            method="POST"
+            className="flex flex-col gap-4"
+          >
             <input
               type="text"
+              name="name"
               placeholder="Your name"
+              required
               className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
             />
 
             <input
               type="tel"
+              name="phone"
               placeholder="Phone number"
+              required
               className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
             />
+
+            <input
+              type="text"
+              name="business"
+              placeholder="Business / Brand name"
+              className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
+            />
+
+            <input
+              type="url"
+              name="website"
+              placeholder="Your website (if any)"
+              className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
+            />
+
+            <select
+              name="goal"
+              required
+              className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
+            >
+              <option value="">What do you need?</option>
+              <option>New website</option>
+              <option>Improve existing website</option>
+              <option>Generate more leads</option>
+              <option>Just exploring</option>
+            </select>
+
+            <select
+              name="budget"
+              className="border border-[#ddd] rounded-md px-4 py-3 text-sm outline-none focus:border-black"
+            >
+              <option value="">Budget range (optional)</option>
+              <option>₹10k – ₹25k</option>
+              <option>₹25k – ₹50k</option>
+              <option>₹50k+</option>
+            </select>
 
             <button
               type="submit"
